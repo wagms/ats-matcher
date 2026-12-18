@@ -4,6 +4,14 @@ Projeto criado no desafio **Criando um Gerador de Currículos ATS-Friendly com L
 
 🔗 **Aplicação publicada:** https://ats-skill-spotter.lovable.app
 
+**Stack:** React 19 · TypeScript · TanStack Router/Start · Tailwind CSS 4 · shadcn/ui · jsPDF · Vite
+
+**Destaques:**
+- Compara currículo e vaga e calcula a compatibilidade com pesos explícitos: 60% palavras-chave, 25% estrutura e 15% densidade e resultados.
+- Gera uma versão do currículo para ATS e exporta em PDF ou `.txt`.
+- Regra de produto declarada na interface: nunca inventa experiência, cargo ou habilidade.
+- Roda no navegador, sem login e sem banco de dados.
+
 ---
 
 ## 📌 Qual problema o app resolve
@@ -18,7 +26,8 @@ O **ATS Match** ataca esse problema: a pessoa cola a descrição da vaga e o pr�
 
 O processo seguiu os 4 passos do desafio: escrever o mega prompt → gerar a primeira versão no Lovable → refinar → publicar.
 
-### Mega prompt (versão final, colada no Lovable em modo Build)
+<details>
+<summary><b>Mega prompt (versão final, colada no Lovable em modo Build)</b> — clique para expandir</summary>
 
 ```markdown
 # App: ATS Match — Otimizador de Currículo para ATS
@@ -76,6 +85,8 @@ Essa regra deve aparecer como um aviso fixo perto da área de geração do curr�
 - Não inventar dados de exemplo que pareçam reais demais (vaga e currículo fictícios genéricos como placeholder).
 ```
 
+</details>
+
 ### O que mudou depois da primeira geração
 
 A primeira versão gerada pelo Lovable já entregou o núcleo funcional (as duas áreas de texto, o cálculo de match, os chips de palavras-chave encontradas/faltando e a geração do currículo ajustado). O pedido de refinamento feito depois, via chat, foi:
@@ -122,7 +133,9 @@ O currículo ATS friendly gerado reorganiza o conteúdo original em seções pad
 
 ## 🛠️ Stack
 
-Projeto gerado e mantido via [Lovable](https://lovable.dev), com sincronização bidirecional para este repositório GitHub. Para rodar localmente:
+Projeto gerado e mantido via [Lovable](https://lovable.dev), com sincronização bidirecional para este repositório GitHub. Tecnologias principais: React 19, TypeScript, TanStack Router e Start, Tailwind CSS 4, componentes shadcn/ui (Radix), React Hook Form, Zod, jsPDF para o PDF e Vite como bundler.
+
+Para rodar localmente (Node.js e npm):
 
 ```bash
 git clone https://github.com/wagms/ats-matcher.git
